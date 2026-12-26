@@ -23,25 +23,25 @@ Physics undergraduate at **Institut Teknologi Sepuluh Nopember (ITS)** focusing 
 
 <div align="center">
   <h3>Connect with Me</h3>
-  <a href="mailto:rayaislamiputraatmaja@gmail.com">
-    <img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://www.instagram.com/islamianoraya/">
-    <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://www.tiktok.com/@islamianoraya/">
-    <img src="https://img.shields.io/badge/TIKTOK-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
-  </a>
+  <table>
+    <tr>
+      <td align="center">
+        <a href="mailto:rayaislamiputraatmaja@gmail.com"><img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+      </td>
+      <td align="center">
+        <a href="https://www.instagram.com/islamianoraya/"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+      </td>
+      <td align="center">
+        <a href="https://www.tiktok.com/@islamianoraya/"><img src="https://img.shields.io/badge/TIKTOK-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+      </td>
+    </tr>
+  </table>
 </div>
 
 ---
 
-### Contributions
+### 👾 Contributions
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Islamianoraya/Islamianoraya/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Islamianoraya/Islamianoraya/output/github-contribution-grid-snake.svg" />
-    <img src="https://raw.githubusercontent.com/Islamianoraya/Islamianoraya/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
-  </picture>
+  <img src="https://media.giphy.com/media/d9QiBcfzg64Io/giphy.gif" width="240" alt="Pac-Man retro animation" />
 </div>
