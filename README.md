@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://github.com/Islamianoraya">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Hi+there!+I'm+Raya+Islami;Physics+Student+%40+ITS;Embedded+Systems+%26+IoT+Tinkerer;Building+with+ESP32+%26+Arduino" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Hi+there!+I'm+IslamianoRaya;Physics+Student+%40+ITS;Embedded+Systems+%26+IoT+Tinkerer;Building+with+ESP32+%26+Arduino" alt="Typing SVG" />
   </a>
 </div>
 
@@ -18,8 +18,8 @@ Physics undergraduate at **Institut Teknologi Sepuluh Nopember (ITS)** focusing 
 
 - 🔭 Tinkering with **ESP32 Super Mini**, **SPI OLED (SSD1331)**, and **Arduino**
 - 🛠️ Building a DIY smartwatch prototype with TP4056 & LiPo power management
-- 🌱 Exploring sensor telemetry, firmware, and solar-powered irrigation systems
-- 💬 Ask me about **Physics, Embedded Hardware, ESP32, or Arduino**
+- 🌱 Exploring solar-powered systems
+- 💬 Ask me about **Instrumentation Physics**
 
 ---
 
@@ -38,11 +38,9 @@ Physics undergraduate at **Institut Teknologi Sepuluh Nopember (ITS)** focusing 
 
 ---
 
-### Contributions & Retro Vibe
+##### 🍄 Contributions
 
 <div align="center">
-  <img src="https://media.giphy.com/media/atQF1zaSGq8s8/giphy.gif" width="80" alt="Mario running" />
-  <br/>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=Islamianoraya&theme=github-dark-blue&hide_border=true" />
     <img src="https://github-readme-streak-stats.herokuapp.com/?user=Islamianoraya&theme=default&hide_border=true" alt="GitHub Streak" />
