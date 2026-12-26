@@ -8,8 +8,6 @@
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=Islamianoraya&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/Islamianoraya?label=Followers&style=social" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/Islamianoraya?label=Stars&style=social" alt="Stars" />
 </div>
 
 <br/>
@@ -38,11 +36,12 @@ Physics undergraduate at **Institut Teknologi Sepuluh Nopember (ITS)** focusing 
 
 ---
 
-##### 🍄 Contributions
+### Contributions
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=Islamianoraya&theme=github-dark-blue&hide_border=true" />
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Islamianoraya&theme=default&hide_border=true" alt="GitHub Streak" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Islamianoraya/Islamianoraya/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Islamianoraya/Islamianoraya/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/Islamianoraya/Islamianoraya/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
   </picture>
 </div>
